@@ -5,4 +5,4 @@ De acordo com Mark Zuckerberg, um dos fundadores da mídia social, o objetivo do
 Dentro desse universo, grandes Compainhas também compõe o valor total de usuários, podendo citar como exemplo, a grande Facebook, a NASA, a Netflix e entre outras. Em um contexto mais técnico, existem uma relação mutua entre algumas compainhas, ou seja, uma conexeção bidirecional entre as mesmas. Sendo assim, buscou analisar uma coleção de dados sobre páginas de compainhas no fecebook de diferentes categorias. Vale ressaltar que, levou em consideração apenas páginas verificadas com selo azul pela rede social até em novembro de 2017.
 
 A análise da redes foi realizada com O Gephi, um pacote de software de código aberto e gratuito para visualização, análise e manipulação de redes e grafos. O processo de análise está disponível na seguinte página: 
-[Objetivo e Justificativa da Análide](https://github.com/wagnerinacio16/Analise-de-Redes-com-gephy/wiki/Objetivo-e-Justificativa-da-An%C3%A1lise).
+[Objetivo e Justificativa da Análise](https://github.com/wagnerinacio16/Analise-de-Redes-com-gephy/wiki/Objetivo-e-Justificativa-da-An%C3%A1lise).
