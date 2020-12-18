@@ -9,5 +9,5 @@ Ademais, não foi desenvolvido questões inciais para explorar as conexões, mas
 Conforme o dicionário Michaelis, seguidor é aquele (1) que segue; continuador; (2) que segue ou vai atrás de alguém ou de algo; perseguidor; (3) que é adepto de um partido, de uma religião, de uma filosofia; partidário, prosélito, sequaz. Ou seja, ser seguidor de alguém também é algo sério. O seguidor é uma pessoa que concorda com aquilo que o influenciador faz ou diz. Seguir um determinado perfil pode dizer mais até sobre o seguidor do que sobre o perfil seguido.
 
 
-# Resultado da Análise de Rede com diferentes Layouts de visualição gráfica:
+### Resultado da Análise de Rede com diferentes Layouts de visualição gráfica:
 ***
